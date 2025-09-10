@@ -1,0 +1,6 @@
+ultralytics==8.2.34
+roboflow==1.1.24
+matplotlib==3.9.0
+pillow==10.3.0
+ipython==8.24.0
+gdown==5.2.0
